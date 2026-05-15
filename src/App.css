@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -34,5 +34,112 @@
   }
   to {
     transform: rotate(360deg);
+  }
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #3b3b3b;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.top-section {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.wallet-card,
+.expense-card {
+  background: #626262;
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1;
+}
+
+.wallet-card span {
+  color: #8cff66;
+}
+
+.expense-card span {
+  color: #f4bb4a;
+}
+
+.income-btn,
+.expense-btn {
+  margin-top: 10px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.income-btn {
+  background: #b5dc52;
+}
+
+.expense-btn {
+  background: #f4bb4a;
+}
+
+.charts-section {
+  margin-top: 30px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.expense-item {
+  margin-top: 20px;
+  background: white;
+  color: black;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  width: 400px;
+  margin: auto;
+  margin-top: 100px;
+  border-radius: 10px;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  inset: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .charts-section {
+    flex-direction: column;
+  }
+
+  .top-section {
+    flex-direction: column;
   }
 }
